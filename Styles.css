@@ -1,0 +1,108 @@
+.lobster-regular {
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+body{
+    background-color: #F4F0E4;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+section{
+    background-color: #FEEAC9
+;
+}
+ #card-wrapper{
+    width:1000px;
+ }
+
+ .card-header{
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image:url(Img/corazones.png);
+    background-size: 400px;
+    margin-bottom: 20px;
+       /* forma de casa */
+    clip-path: polygon(
+        0% 40%,  /* lado inclinacion izquierdo techo */
+        50% 0%,  /* punta techo */
+        100% 40%, /* lado derecho techo */
+        100% 100%,
+        0% 100%)
+ }
+
+ h1{
+    margin: 0;
+    font-family: "Lobster", sans-serif;
+    font-size: 55px;
+ }
+ .pictures{
+    
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: 150px;
+    justify-content: space-around;
+    position: relative;
+
+}
+.effect{
+    height: 500px;
+    width: 1000px;
+    background-image:url(https://www.pngarts.com/files/4/Kiss-Transparent-Background-PNG.png);
+    background-size: 160px;
+    position:absolute;
+    top: 0;
+    left: 0;
+    opacity:0.3;
+}
+.player{
+    height: 400px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 0px;
+}
+
+.animated-heart {
+    width: 200px;
+    margin-right: 15px;
+    animation: girar 1s linear infinite;
+}
+
+@keyframes girar {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.player{
+  height: 400px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* centrado */
+  position: relative; /* IMPORTANTE */
+  overflow: hidden;
+}
+.picture_1{
+img{transform : rotate(15deg);}
+}
+.pictore_2{
+img{};
+}
+
+
